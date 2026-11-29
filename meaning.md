@@ -394,5 +394,6 @@ Meaning: Black
 28 November 2026- 
 #kanji 
  先
-Meaning: Before, Ahead
 
+29 november 2026-
+### Kanji 1: 肉 - Meat 
