@@ -17,3 +17,8 @@ Q12. ( ) は 田中さん の つくえ ですか。 -> Ans: 2. こちら
 
 
 
+29 november 2026-
+### Day 1-4: て-Form ✅
+- Group 1 verbs me ます se pehle wala sound kaat ke naya lagate hai.
+- き -> いて, み/び/に -> んで, ち/り/い -> って, し -> して
+- Example: かきます -> かいて, のみます -> のんで, かいます -> かって
