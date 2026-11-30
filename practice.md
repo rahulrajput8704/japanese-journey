@@ -22,3 +22,10 @@ Q12. ( ) は 田中さん の つくえ ですか。 -> Ans: 2. こちら
 - Group 1 verbs me ます se pehle wala sound kaat ke naya lagate hai.
 - き -> いて, み/び/に -> んで, ち/り/い -> って, し -> して
 - Example: かきます -> かいて, のみます -> のんで, かいます -> かって
+
+30 November 2026-
+
+# Day 1-4 - Verbs Clear ✅
+ます Form: たべます / かきます / のみます
+Dictionary: ます -> る/う (たべる / かく / のむ)
+て Form: ます -> て (たべて / かいて / のんで) | い -> って (かって / あって / いって)
