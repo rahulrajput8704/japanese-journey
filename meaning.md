@@ -397,3 +397,6 @@ Meaning: Black
 
 29 november 2026-
 ### Kanji 1: 肉 - Meat 
+
+30 November 2026-
+## 間 - Interval / Space
