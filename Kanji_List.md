@@ -66,6 +66,6 @@
 66.south
 67.school
 68.Black
-69.before,head
+69.before,ahead
 70.meat
 71.Interval,space
