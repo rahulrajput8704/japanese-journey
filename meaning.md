@@ -405,3 +405,11 @@ Meaning: Black
 
 1. tobu - to fly / to jump - とぶ / 飛ぶ
 2. toshi - year / age / city - とし / 年 / 都市
+
+
+# N5 Kanji - Flower
+
+## 花 - Hana
+- Meaning: Flower
+
+
