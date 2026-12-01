@@ -77,3 +77,44 @@ Example: のみます -> のむ, はなします -> はなす, かきます -> �
 
 #12#
 *Day 4 - Group 1 Te-form:* み・び・に -> んで (のんで), い・ち・り -> って (かって), き -> いて / ぎ -> いで (かいて), し -> して (はなして).
+
+#13
+# N5 Grammar - Day 5 - ない Form (Na-i Form)
+
+## Rule 1 - Group 2 (Ichidan) - 
+ます hatao + ない lagao
+
+- たべます -> たべない (nahi khata)
+- みます -> みない (nahi dekhta)
+- ねます -> ねない (nahi sota)
+- おきます -> おきない (nahi uthta)
+- おしえます -> おしえない (nahi sikhata)
+
+## Rule 2 - Group 1 (Godan) - i -> a
+Last ki i ko a me badlo + ない
+
+- かきます -> かかない (nahi likhta)
+- よみます -> よまない (nahi padhta)
+- のみます -> のまない (nahi peeta)
+- はなします -> はなさない (nahi bolta)
+- つくります -> つくらない (nahi banata)
+- あそびます -> あそばない (nahi khelta)
+- およぎます -> およがない (nahi tairta)
+- かえります -> かえらない (nahi lautta)
+- はたらきます -> はたらかない (nahi kaam karta)
+- いきます -> いかない (nahi jaata)
+- ききます -> きかない (nahi sunta)
+
+## Rule 3 - Special Group 1 - i -> wa
+- あいます -> あわない (nahi milta)
+- かいます -> かわない (nahi kharidta)
+
+## Rule 4 - Group 3 (Irregular) - Ratna hai
+- します -> しない (nahi karta)
+- きます -> こない (nahi aata)
+
+## Day 5 Test Result - 17/20
+Galti wale 3 yaad rakhne hai:
+- はたらきます -> はたらかない
+- いきます -> いかない
+- きます -> こない
