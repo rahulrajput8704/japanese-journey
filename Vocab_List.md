@@ -346,3 +346,5 @@
 346.noburu
 347.tomeru
 348.isogu
+349.tobu
+350.toshi
