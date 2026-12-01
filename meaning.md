@@ -400,3 +400,8 @@ Meaning: Black
 
 30 November 2026-
 ## 間 - Interval / Space
+
+1 december 2026-
+
+1. tobu - to fly / to jump - とぶ / 飛ぶ
+2. toshi - year / age / city - とし / 年 / 都市
