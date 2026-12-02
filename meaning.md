@@ -413,3 +413,12 @@ Meaning: Black
 - Meaning: Flower
 
 
+2 december 2026-
+# N5 Vocab
+
+1. akarui - Ujala / Bright
+2. semai - Tang / Chhota / Narrow
+3. karui - Halka / Light
+4. omoi - Bhaari / Heavy
+5. kurai - Andhera / Dark
+
