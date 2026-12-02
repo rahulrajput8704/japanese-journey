@@ -348,3 +348,8 @@
 348.isogu
 349.tobu
 350.toshi
+351.akarui
+352.semai
+353.karui
+354.omoi
+355.kurai
