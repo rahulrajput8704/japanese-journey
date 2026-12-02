@@ -29,3 +29,19 @@ Q12. ( ) は 田中さん の つくえ ですか。 -> Ans: 2. こちら
 ます Form: たべます / かきます / のみます
 Dictionary: ます -> る/う (たべる / かく / のむ)
 て Form: ます -> て (たべて / かいて / のんで) | い -> って (かって / あって / いって)
+
+
+2 december 2026
+# N5 Day 1 to Day 5 
+
+## Groups
+Group 2: tabemasu, mimasu, nemasu, okimasu
+Group 3: shimasu, kimasu
+Baaki sab Group 1
+
+## Forms - Dictionary / Te / Nai
+tabemasu -> taberu / tabete / tabenai
+kakimasu -> kaku / kaite / kakanai
+nomimasu -> nomu / nonde / nomanai
+shimasu -> suru / shite / shinai
+kimasu -> kuru / kite / konai
