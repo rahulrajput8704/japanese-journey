@@ -422,3 +422,9 @@ Meaning: Black
 4. omoi - Bhaari / Heavy
 5. kurai - Andhera / Dark
 
+
+# Kanji - 安
+
+**Kanji:** 安
+**Meaning:** Cheap / Peaceful / Safe
+
