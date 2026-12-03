@@ -118,3 +118,9 @@ Galti wale 3 yaad rakhne hai:
 - はたらきます -> はたらかない
 - いきます -> いかない
 - きます -> こない
+
+
+Day 6 - た Form (Past)
+Group 2: ます -> た | Group 3: します -> した, きます -> きた
+Group 1: い ち り -> った, み に び -> んだ, き -> いた
+Special: いきます -> いった
