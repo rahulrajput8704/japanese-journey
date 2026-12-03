@@ -129,7 +129,7 @@
 129. onegaishimasu
 130. sayounara
 131. ohayou gozaimasu
-132. origatou gozaimasu
+132. arigatou gozaimasu
 133. mado
 134. tsukue
 135. konbanwa
