@@ -432,3 +432,10 @@ Meaning: Black
 3 december 2026-
 Kanji: 多 (た / おおい) - many / much
 
+Vocab - Quantity / Frequency
+1. よく (yoku) - often / acche se
+2. あまり (amari) - zyada nahi - amari + negative
+3. ぜんぜん (zenzen) - bilkul nahi / bilkul
+4. すこし (sukoshi) - thoda sa
+5. たくさん (takusan) - bahut saara
+
