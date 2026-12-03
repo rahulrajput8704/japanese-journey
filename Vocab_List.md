@@ -353,3 +353,8 @@
 353.karui
 354.omoi
 355.kurai
+356.yoku
+357.amari
+358.zenzen
+359.sukoshi
+360.takusan
