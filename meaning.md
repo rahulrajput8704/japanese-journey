@@ -428,3 +428,7 @@ Meaning: Black
 **Kanji:** 安
 **Meaning:** Cheap / Peaceful / Safe
 
+
+3 december 2026-
+Kanji: 多 (た / おおい) - many / much
+
