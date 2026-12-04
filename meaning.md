@@ -439,3 +439,16 @@ Vocab - Quantity / Frequency
 4. すこし (sukoshi) - thoda sa
 5. たくさん (takusan) - bahut saara
 
+
+4 sec 2026-## Japanese Vocab - Day 7
+
+| Vocab | Reading | Meaning |
+| :--- | :--- | :--- |
+| 玄関 | げんかん (genkan) | Entrance / Entryway |
+| 神社 | じんじゃ (jinja) | Shrine |
+| 脱ぐ | ぬぐ (nugu) | To take off (clothes / shoes) |
+| 履く | はく (haku) | To wear (shoes / pants / socks) |
+| 洗う | あらう (arau) | To wash |
+
+
+
