@@ -45,3 +45,11 @@ kakimasu -> kaku / kaite / kakanai
 nomimasu -> nomu / nonde / nomanai
 shimasu -> suru / shite / shinai
 kimasu -> kuru / kite / konai
+
+
+3 december 2026-#practice#
+
+た Form (Past)
+Group 2: ます -> た | Group 3: します -> した, きます -> きた
+Group 1: い ち り -> った, み に び -> んだ, き -> いた
+Special: いきます -> いった
