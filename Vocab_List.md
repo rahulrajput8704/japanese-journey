@@ -358,3 +358,8 @@
 358.zenzen
 359.sukoshi
 360.takusan
+361.genkan
+362.jinju
+363.haku
+364.arau
+365.nugu
