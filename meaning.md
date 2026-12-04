@@ -451,4 +451,6 @@ Vocab - Quantity / Frequency
 | 洗う | あらう (arau) | To wash |
 
 
+#kanji
 
+### 名 - な / めい (na / mei) - Name / Famous
