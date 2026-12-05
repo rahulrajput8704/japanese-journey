@@ -454,3 +454,13 @@ Vocab - Quantity / Frequency
 #kanji
 
 ### 名 - な / めい (na / mei) - Name / Famous
+
+5 December 2026-
+
+- *ときどき (tokidoki)* - Sometimes
+- *いただきます (itadakimasu)* - Thank you for the meal / Let's eat (said before eating)
+- *ごちそうさまでした (gochisousama deshita)* - Thank you for the meal / That was delicious (said after eating)
+- *いってらっしゃい (itterasshai)* - Have a safe trip / Take care, see you later (said to someone leaving)
+- *ごめんなさい (gomennasai)* - I'm sorry / Forgive me
+
+
