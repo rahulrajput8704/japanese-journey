@@ -463,4 +463,7 @@ Vocab - Quantity / Frequency
 - *いってらっしゃい (itterasshai)* - Have a safe trip / Take care, see you later (said to someone leaving)
 - *ごめんなさい (gomennasai)* - I'm sorry / Forgive me
 
+#kanji
 
+*1. 聞*
+- *Meaning:* Hear / Listen
