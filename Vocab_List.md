@@ -363,3 +363,8 @@
 363.haku
 364.arau
 365.nugu
+366.tokidoki
+367.itadakimasu
+368.gochisousama
+369.itterasshai
+370.gomennasai
