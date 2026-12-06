@@ -368,3 +368,8 @@
 368.gochisousama
 369.itterasshai
 370.gomennasai
+371.tamani
+372.ittekimasu
+373.yoroshiku
+374.douitashimashite
+375.sakana
