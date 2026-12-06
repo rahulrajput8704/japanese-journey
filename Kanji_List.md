@@ -74,3 +74,4 @@
 74.many/much
 75.name/famous 
 76.Hear/listen/ask
+77.shop/store 
