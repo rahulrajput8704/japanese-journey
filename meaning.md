@@ -476,3 +476,8 @@ Vocab - Quantity / Frequency
 3. Yoroshiku - よろしく - Nice to meet you
 4. Douitashimashite - どういたしまして - You're welcome
 5. Sakana - さかな - Fish
+
+
+# Kanji -
+1. 店 - みせ (mise) - Shop / Store
+  
