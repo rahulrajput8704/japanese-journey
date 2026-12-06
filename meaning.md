@@ -467,3 +467,12 @@ Vocab - Quantity / Frequency
 
 *1. 聞*
 - *Meaning:* Hear / Listen
+
+
+6 december 2026-
+
+1. Tamani - たまに - Occasionally / Sometimes
+2. Ittekimasu - いってきます - I'm leaving, I'll be back
+3. Yoroshiku - よろしく - Nice to meet you
+4. Douitashimashite - どういたしまして - You're welcome
+5. Sakana - さかな - Fish
