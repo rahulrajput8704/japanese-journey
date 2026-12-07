@@ -491,4 +491,6 @@ Vocab - Quantity / Frequency
 | きらい | kirai | Dislike / Hate |
 | じょうず | jouzu | Skillful / Good at |
 
-  
+#kanji
+
+- 社 = Company / Shrine
