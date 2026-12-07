@@ -480,4 +480,15 @@ Vocab - Quantity / Frequency
 
 # Kanji -
 1. 店 - みせ (mise) - Shop / Store
+
+7 dec 2026- Vocab 5 Words
+
+| Japanese | Romaji | English Meaning |
+| --- | --- | --- |
+| べんり | benri | Convenient |
+| ふべん | fuben | Inconvenient |
+| すき | suki | Like / Fond of |
+| きらい | kirai | Dislike / Hate |
+| じょうず | jouzu | Skillful / Good at |
+
   
