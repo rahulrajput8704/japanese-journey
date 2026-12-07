@@ -373,3 +373,8 @@
 373.yoroshiku
 374.douitashimashite
 375.sakana
+376.benri
+377.fuben
+378.suki
+379.kirai
+380.jouzu
