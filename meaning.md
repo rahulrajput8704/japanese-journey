@@ -494,3 +494,12 @@ Vocab - Quantity / Frequency
 #kanji
 
 - 社 = Company / Shrine
+
+
+8 dec 2026-
+
+1. はしります / hashiru - to run
+2. のります / noru - to ride/get on
+3. たつ / tatsu - to stand
+4. おります / oriru - to get off
+5. わたります / wataru - to cross
