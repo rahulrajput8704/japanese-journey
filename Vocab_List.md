@@ -378,3 +378,8 @@
 378.suki
 379.kirai
 380.jouzu
+381.hashiru
+382.noru
+383.tatsu
+384.oriru
+385.wataru
