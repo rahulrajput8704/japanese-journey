@@ -76,3 +76,4 @@
 76.Hear/listen/ask
 77.shop/store 
 78.company/shrine
+79.Language/word 
