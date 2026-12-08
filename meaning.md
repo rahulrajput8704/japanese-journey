@@ -503,3 +503,6 @@ Vocab - Quantity / Frequency
 3. たつ / tatsu - to stand
 4. おります / oriru - to get off
 5. わたります / wataru - to cross
+
+# Kanji - 語- meaning/word
+
