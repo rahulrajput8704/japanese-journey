@@ -383,3 +383,8 @@
 383.tatsu
 384.oriru
 385.wataru
+386.shinpai
+387.anzen
+388.kiken
+389.hitsuyou
+390.nesshin
