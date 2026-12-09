@@ -506,3 +506,6 @@ Vocab - Quantity / Frequency
 
 # Kanji - 語- meaning/word
 
+9 dec 2026-
+Kanji - 高 - High/Tall/Expensive 
+
