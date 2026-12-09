@@ -509,3 +509,10 @@ Vocab - Quantity / Frequency
 9 dec 2026-
 Kanji - 高 - High/Tall/Expensive 
 
+
+# N5 Vocab 
+1. shinpai (しんぱい) - chinta / worry
+2. anzen (あんぜん) - surakshit / safe
+3. kiken (きけん) - khatra / dangerous
+4. hitsuyou (ひつよう) - zaroori / necessary
+5. nesshin (ねっしん) - mehnati / enthusiastic
