@@ -521,3 +521,11 @@ Kanji - 高 - High/Tall/Expensive
 
 Kanji
 外- outside
+
+| No. | Japanese | Romaji | Meaning | Example |
+| --- | --- | --- | --- | --- |
+| 1 | おぼえる | oboeru | Yaad karna | たんごを おぼえます。 |
+| 2 | いう | iu | Kehna | せんせいは そう いいます。 |
+| 3 | おもう | omou | Sochna (feel) | わたしは そう おもいます。 |
+| 4 | かんがえる | kangaeru | Sochna (soch-vichar) | よく かんがえて ください。 |
+| 5 | おわる | owaru | Khatam hona | じゅぎょうが おわります。 |
