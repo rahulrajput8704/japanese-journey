@@ -388,3 +388,8 @@
 388.kiken
 389.hitsuyou
 390.nesshin
+391.oboeru
+392.iu
+393.omou
+394.kangaeru
+395.owaru
