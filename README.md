@@ -7,5 +7,5 @@ Hiragana + Katakana + 226 Vocab + 44 Kanji
 | --- | --- |
 | Hiragana 46 | ✅ Done |
 | Katakana 46 | ✅ Done |
-| Vocab | ✅ 800/ 390 Done |
+| Vocab | ✅ 800/ 395 Done |
 | Kanji | ✅ 105 /81 Done |
