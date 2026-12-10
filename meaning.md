@@ -516,3 +516,8 @@ Kanji - 高 - High/Tall/Expensive
 3. kiken (きけん) - khatra / dangerous
 4. hitsuyou (ひつよう) - zaroori / necessary
 5. nesshin (ねっしん) - mehnati / enthusiastic
+
+10 dec 2026-
+
+Kanji
+外- outside
