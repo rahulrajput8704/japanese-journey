@@ -393,3 +393,8 @@
 393.omou
 394.kangaeru
 395.owaru
+396.juubun
+397.hen
+398.teinei
+399.majime
+400.iroiro
