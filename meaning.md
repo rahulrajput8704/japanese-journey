@@ -535,3 +535,20 @@ Kanji
 | Kanji | Meaning | Onyomi | Kunyomi | Words |
 | --- | --- | --- | --- | --- |
 | 食 | Eat / Food | しょく | たべ / くう | 食べる 
+
+# N5 Vocab - 
+
+1. 十分 - juubun - Kaafi / Enough
+   Ex: Juubun desu - Kaafi hai
+
+2. 変 - hen - Ajeeb / Strange
+   Ex: Hen na hito - Ajeeb aadmi
+
+3. 丁寧 - teinei - Polite / Dhyaan se
+   Ex: Teinei ni kakimasu - Dhyaan se likhta hu
+
+4. 真面目 - majime - Serious / Mehnati
+   Ex: Majime na gakusei - Serious student
+
+5. 色々 - iroiro - Alag-alag / Various
+   Ex: Iroiro arimasu - Kai tarah ki cheezein hain
