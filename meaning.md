@@ -529,3 +529,9 @@ Kanji
 | 3 | おもう | omou | Sochna (feel) | わたしは そう おもいます。 |
 | 4 | かんがえる | kangaeru | Sochna (soch-vichar) | よく かんがえて ください。 |
 | 5 | おわる | owaru | Khatam hona | じゅぎょうが おわります。 |
+
+
+11 dec 2026-
+| Kanji | Meaning | Onyomi | Kunyomi | Words |
+| --- | --- | --- | --- | --- |
+| 食 | Eat / Food | しょく | たべ / くう | 食べる 
