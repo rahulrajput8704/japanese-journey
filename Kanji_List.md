@@ -80,3 +80,4 @@
 80.High/Tall/Expensive 
 81.Outside
 82.Eat,food
+83.Spirit, mind, air 
