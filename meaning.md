@@ -552,3 +552,8 @@ Kanji
 
 5. 色々 - iroiro - Alag-alag / Various
    Ex: Iroiro arimasu - Kai tarah ki cheezein hain
+
+12 dec 2026-
+
+# Kanji - 気- spirit,mind,air
+
