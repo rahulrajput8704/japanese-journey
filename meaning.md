@@ -557,3 +557,9 @@ Kanji
 
 # Kanji - 気- spirit,mind,air
 
+13 dec 2026-
+
+Kanji: 電
+Reading: DEN
+Meaning: Electricity / Bijli
+
