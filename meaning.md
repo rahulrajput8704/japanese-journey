@@ -563,3 +563,7 @@ Kanji: 電
 Reading: DEN
 Meaning: Electricity / Bijli
 
+14 dec 2026
+kanji
+
+言 - いう - say
