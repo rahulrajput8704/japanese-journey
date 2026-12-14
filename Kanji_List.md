@@ -82,3 +82,4 @@
 82.Eat,food
 83.Spirit, mind, air 
 84.electricity
+87.say
