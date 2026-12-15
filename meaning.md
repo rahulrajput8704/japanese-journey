@@ -567,3 +567,7 @@ Meaning: Electricity / Bijli
 kanji
 
 言 - いう - say
+
+15 dec 2026-
+話 - Speak / Talk
+
