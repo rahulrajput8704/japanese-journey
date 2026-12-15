@@ -83,3 +83,4 @@
 83.Spirit, mind, air 
 84.electricity
 87.say
+88.Speak/talk
