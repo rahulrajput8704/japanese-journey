@@ -82,6 +82,6 @@
 82.Eat,food
 83.Spirit, mind, air 
 84.electricity
-87.say
-88.Speak/talk
-89.New
+85.say
+86.Speak/talk
+87.New
