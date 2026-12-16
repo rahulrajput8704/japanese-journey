@@ -571,3 +571,7 @@ kanji
 15 dec 2026-
 話 - Speak / Talk
 
+16 dec 2026-
+Kanji: 新- new
+
+
