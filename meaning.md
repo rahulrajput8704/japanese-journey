@@ -574,5 +574,6 @@ kanji
 17 dec 2026-
 Kanji: 新- new
 
-
+18 dec 2026-
+# Kanji - 時- Time,hour
 
