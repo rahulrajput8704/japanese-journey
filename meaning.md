@@ -577,3 +577,6 @@ Kanji: 新- new
 18 dec 2026-
 # Kanji - 時- Time,hour
 
+19 dec 2026-
+# Kanji - 読- read
+
