@@ -580,3 +580,10 @@ Kanji: 新- new
 19 dec 2026-
 # Kanji - 読- read
 
+
+20 dec 2026-
+# N5 Vocab 
+
+1.Narau- to learn
+2 oshieru- To teach
+
