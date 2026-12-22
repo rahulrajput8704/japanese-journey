@@ -581,9 +581,14 @@ Kanji: 新- new
 # Kanji - 読- read
 
 
-20 dec 2026-
+21 dec 2026-
 # N5 Vocab 
 
 1.Narau- to learn
 2 oshieru- To teach
 
+22 dec 2026-# N5 Vocab - 
+
+## 1. かわる - Kawaru- to change
+
+## 2. つづく - Tsuzuku- to continue 
