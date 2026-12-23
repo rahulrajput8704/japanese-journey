@@ -631,3 +631,12 @@ Formula: 私は + [cheez] が + 好きです / ほしいです / わかります
 - です = sentence ke sabse end me
 - 私は = Main (baat mere baare me hai), aksar hata bhi dete hain
   日本語がわかります = 私は日本語がわかります (dono sahi)
+
+
+
+
+# Vocab - Harau / Okuru
+
+## 1. 払う (harau)- to pay
+
+## 2. 送る (okuru)- to send
