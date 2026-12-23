@@ -402,3 +402,5 @@
 402.oshieru
 403.kawaru
 404.narau
+405.harau
+406.okuru
