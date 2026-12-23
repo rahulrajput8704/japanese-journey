@@ -592,3 +592,42 @@ Kanji: 新- new
 ## 1. かわる - Kawaru- to change
 
 ## 2. つづく - Tsuzuku- to continue 
+
+23 dec 2026
+
+# Particle - が (ga)
+
+## Concept
+が = Zor dena - YEHI hai, dusra nahi
+Kaun / Kya ke peeche lagta hai
+
+## Formula
+[Kaun/Kya] + が + [baaki baat]
+
+## Rule 1: Kaun aaya / Kya hai
+- 友達が来ました - Tomodachi ga kimashita - Dost aaya
+- 田中さんが来ました - Tanaka-san ga kimashita - Tanaka-san aaya
+- 雨が降っています - Ame ga futte imasu - Baarish ho rahi hai
+
+## Rule 2: Pasand / Chahiye / Samajh aana
+In 3 ke saath hamesha が lagega, を nahi lagega.
+
+Formula: 私は + [cheez] が + 好きです / ほしいです / わかります
+
+- 好きです (suki desu) = Pasand hai
+  私は寿司が好きです - Watashi wa sushi ga suki desu - Mujhe sushi pasand hai
+  私は日本語が好きです - Watashi wa nihongo ga suki desu - Mujhe Japanese pasand hai
+
+- ほしいです (hoshii desu) = Chahiye (cheez ke liye)
+  私は本がほしいです - Watashi wa hon ga hoshii desu - Mujhe kitaab chahiye
+  私は車がほしいです - Watashi wa kuruma ga hoshii desu - Mujhe car chahiye
+
+- わかります (wakarimasu) = Samajh aati hai
+  私は日本語がわかります - Watashi wa nihongo ga wakarimasu - Mujhe Japanese samajh aati hai
+  私は英語がわかります - Watashi wa eigo ga wakarimasu - Mujhe English samajh aati hai
+
+## Yaad Rakhna
+- が = shabd ke peeche, sentence ke beech me
+- です = sentence ke sabse end me
+- 私は = Main (baat mere baare me hai), aksar hata bhi dete hain
+  日本語がわかります = 私は日本語がわかります (dono sahi)
