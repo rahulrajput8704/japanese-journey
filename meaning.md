@@ -646,3 +646,7 @@ Formula: 私は + [cheez] が + 好きです / ほしいです / わかります
 ## を (wo) Particle
 - Trick: Ask the verb "WHAT?" - Put を after the answer. Ex: 本(ほん)を 読(よ)みます (I read a book)
 - Feeling/Liking = が, Physical action = を | Written as wo in romaji, pronounced o.
+
+
+# Vocab 
+- 音楽 (ongaku) - Music
