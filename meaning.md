@@ -650,3 +650,28 @@ Formula: 私は + [cheez] が + 好きです / ほしいです / わかります
 
 # Vocab 
 - 音楽 (ongaku) - Music
+
+
+25 dec 2026-
+
+# Particle に (ni) - Day 1
+
+## Matlab
+に = ko / ki taraf
+Jahan ja raha hu, us jagah ke peeche に lagta hai.
+
+## Formula
+Jagah + に + 行きます / 帰ります
+
+## Examples
+- 私は 学校に 行きます。
+  Watashi wa gakkou ni ikimasu.
+  Main school ko ja raha hu.
+
+- 私は 家に 帰ります。
+  Watashi wa ie ni kaerimasu.
+  Main ghar ko wapas ja raha hu.
+
+## Yaad rakhna
+Aaj sirf 1 use seekha: jaane ki jagah ke saath に.
+Baaki use baad me.
