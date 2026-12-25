@@ -53,3 +53,16 @@ kimasu -> kuru / kite / konai
 Group 2: ます -> た | Group 3: します -> した, きます -> きた
 Group 1: い ち り -> った, み に び -> んだ, き -> いた
 Special: いきます -> いった
+
+
+25 december 2026-
+
+1.Watashi wa Gakusei desu
+
+2.Watashi wa sushi ga suki desu
+
+3.Watashi wa gakkou ni ikimasu
+
+4.Watashi wa ongaku wo kikimasu
+
+5.Watashi wa mizu wo nomimasu
