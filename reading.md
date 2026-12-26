@@ -37,3 +37,25 @@ Time: 9 min | Score: 3/4
 - Furigana har baar mat padho, Kanji se samjho
 - Target: 9 min -> 4 min
 
+20 dec 2026-# 
+Particles Day 3 - で (de)
+
+## Meaning
+で = Where is the action happening?
+Formula: Place + で + Action
+
+## Examples
+- 学校で 勉強します - I study at school
+- 家で 音楽を 聞きます - I listen to music at home
+- レストランで ご飯を 食べます - I eat food at a restaurant
+
+## に vs で
+- 学校に 行きます - I go to school (destination)
+- 学校で 勉強します - I study at school (action)
+
+Trick: Going/Coming = に, Doing something = で
+
+## Other uses of で
+- 箸で 食べます - I eat with chopsticks
+- 電車で 行きます - I go by train
+- 日本語で 話します - I speak in Japanese
