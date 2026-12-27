@@ -675,3 +675,10 @@ Jagah + に + 行きます / 帰ります
 ## Yaad rakhna
 Aaj sirf 1 use seekha: jaane ki jagah ke saath に.
 Baaki use baad me.
+
+
+27 dec 2026-# 
+Particle - he (e)
+he = direction / kis taraf ja raha hu. Formula: Jagah + e + ikimasu/kimasu/kaerimasu
+Example: Watashi wa gakkou e ikimasu. (Main school ki taraf jata hu)
+Ni = pahuchna, He = taraf jaana. Dono N5 me sahi hai.
