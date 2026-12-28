@@ -682,3 +682,9 @@ Particle - he (e)
 he = direction / kis taraf ja raha hu. Formula: Jagah + e + ikimasu/kimasu/kaerimasu
 Example: Watashi wa gakkou e ikimasu. (Main school ki taraf jata hu)
 Ni = pahuchna, He = taraf jaana. Dono N5 me sahi hai.
+
+
+28 dec 2026-
+
+*と = Cheez ke baad = aur | Bande ke baad = ke saath*
+*すしと カレー / ともだちと がっこうへ いきました*
