@@ -688,3 +688,7 @@ Ni = pahuchna, He = taraf jaana. Dono N5 me sahi hai.
 
 *と = Cheez ke baad = aur | Bande ke baad = ke saath*
 *すしと カレー / ともだちと がっこうへ いきました*
+
+29 dec 2026-# Kara (から) - From
+Kara means "from" and shows the starting point.
+Example: Jugyou wa juuji kara desu. (Class is from 10 o'clock.)
