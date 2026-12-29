@@ -11,6 +11,12 @@ N5 Reading
 
 昼休(ひるやす)みに 友達(ともだち)と いっしょに ごはんを 食(た)べます。友達(ともだち)の 名前(なまえ)は 佐藤(さとう)さんです。佐藤(さとう)さんは 本(ほん)が 好(す)きです。
 
+
+29 dec 2026-
+# N5 Reading Passage Practice
+Watashi wa Rahul desu. Indo kara kimashita. Mainichi asa rokuji ni okimasu. Shichiji kara Nihongo wo benkyou shimasu. Hachiji ni basu de gakkou e ikimasu.
+Score: 4/4
+
 日曜日(にちようび)は 家(いえ)で 本(ほん)を 読(よ)みます。ときどき 映画(えいが)を 見(み)ます。
 
 20 dec 2026-# N5 Reading Passage 1 - Suzuki-san no Kazoku
