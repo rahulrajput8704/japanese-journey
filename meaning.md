@@ -692,3 +692,7 @@ Ni = pahuchna, He = taraf jaana. Dono N5 me sahi hai.
 29 dec 2026-# Kara (から) - From
 Kara means "from" and shows the starting point.
 Example: Jugyou wa juuji kara desu. (Class is from 10 o'clock.)
+
+29 dec 2026-- **まで (made)** means "until / till / up to" and marks the end point or limit.
+- It is used for both place and time, e.g. `Eki made ikimasu` (I go to the station) and `Ashita made matte kudasai` (Please wait until tomorrow).
+- It often pairs with から (kara = from), e.g. `9-ji kara 5-ji made` (from 9 o'clock till 5 o'clock).
