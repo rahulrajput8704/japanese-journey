@@ -136,3 +136,8 @@ Special: いきます -> いった
 - ました = Past (kiya)
 - ませんでした = Past Negative (nahi kiya)
 
+1 January 2027-
+## i-Adjective vs na-Adjective
+Words ending in -ai, -ii, -ui, -oi are i-adjectives (takai, oishii, samui, osoi); all others are na-adjectives (genki, suki, shizuka).
+Exceptions: kirei, yuumei, kirai look like i-adjectives but are na-adjectives.
+
