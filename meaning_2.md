@@ -13,3 +13,7 @@ The particle の (no) connects two nouns and shows possession, like "of" or "'s"
 
 2 January 2026-
 | yasumi | やすみ | 休み | holiday / rest |
+
+
+#Kanji 
+午 - noon
